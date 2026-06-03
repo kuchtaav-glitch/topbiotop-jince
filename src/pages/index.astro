@@ -1,0 +1,808 @@
+---
+import "../styles/global.css";
+import heroImage from "../assets/hero.jpg";
+import logoImage from "../assets/logo1.png";
+---
+
+<html lang="cs" class="scroll-smooth">
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>TOP BIOTOP JINCE</title>
+  </head>
+
+  <body class="bg-white text-gray-800">
+
+
+
+
+    <!-- NAVBAR -->
+    <nav class="fixed top-0 left-0 w-full bg-white/80 backdrop-blur-md border-b border-white/20 z-50">
+
+      <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-5">
+
+        <!-- LOGO -->
+        <a
+          href="#top"
+          class="flex items-center gap-4 group"
+        >
+
+          <img
+            src={logoImage.src}
+            alt="TOP BIOTOP logo"
+            class="h-10 w-auto transition duration-300 group-hover:scale-105"
+          />
+
+          <span class="text-2xl md:text-3xl font-black text-blue-600 tracking-tight">
+            TOP BIOTOP
+          </span>
+
+        </a>
+
+        <!-- DESKTOP MENU -->
+        <div class="hidden md:flex gap-8 text-lg font-medium">
+
+          <a href="#onas" class="hover:text-blue-500 transition">
+            O nás
+          </a>
+
+          <a href="#aktivity" class="hover:text-blue-500 transition">
+            Aktivity
+          </a>
+
+          <a href="#oteviraci-doba" class="hover:text-blue-500 transition">
+            Otevírací doba
+          </a>
+
+          <a href="#cennik" class="hover:text-blue-500 transition">
+            Ceník
+          </a>
+
+          <a href="#galerie" class="hover:text-blue-500 transition">
+            Galerie
+          </a>
+
+          <a href="#kontakt" class="hover:text-blue-500 transition">
+            Kontakt
+          </a>
+
+        </div>
+
+        <!-- HAMBURGER BUTTON -->
+        <button
+          id="menu-btn"
+          class="md:hidden text-4xl text-blue-600"
+        >
+          ☰
+        </button>
+
+      </div>
+
+      <!-- MOBILE MENU -->
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden flex flex-col px-6 pb-6 gap-5 bg-white text-lg font-medium"
+      >
+
+        <a href="#onas" class="hover:text-blue-500 transition">
+          O nás
+        </a>
+
+        <a href="#aktivity" class="hover:text-blue-500 transition">
+          Aktivity
+        </a>
+
+        <a href="#oteviraci-doba" class="hover:text-blue-500 transition">
+          Otevírací doba
+        </a>
+
+        <a href="#cennik" class="hover:text-blue-500 transition">
+          Ceník
+        </a>
+
+        <a href="#galerie" class="hover:text-blue-500 transition">
+          Galerie
+        </a>
+
+        <a href="#kontakt" class="hover:text-blue-500 transition">
+          Kontakt
+        </a>
+
+      </div>
+
+    </nav>
+
+    <!-- SCRIPT -->
+    <script>
+
+      const menuBtn = document.getElementById("menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+
+      menuBtn?.addEventListener("click", () => {
+        mobileMenu?.classList.toggle("hidden");
+      });
+
+    </script>
+
+
+
+    <!-- HERO -->
+    <section
+      id="top"
+      class="relative h-screen bg-cover bg-center flex items-center justify-center"
+      style={`background-image: url(${heroImage.src})`}
+    >
+
+      <!-- OVERLAY -->
+      <div class="absolute inset-0 bg-black/45"></div>
+
+      <!-- CONTENT -->
+      <div class="relative z-10 text-center px-6 max-w-5xl">
+
+        <p class="uppercase tracking-[0.3em] text-sm md:text-base text-white/80 mb-6">
+          Přírodní koupaliště & kemp
+        </p>
+
+        <h1 class="text-5xl md:text-7xl font-black text-white leading-tight mb-8">
+          TOP BIOTOP
+          <br />
+          JINCE
+        </h1>
+
+        <p class="text-lg md:text-2xl text-white/90 mb-10 max-w-2xl mx-auto leading-relaxed">
+          Moderní přírodní koupaliště s biologicky
+          čištěnou vodou bez chemie.
+        </p>
+
+        <a
+          href="#onas"
+          class="inline-flex items-center justify-center bg-blue-600 hover:bg-blue-700 transition px-8 py-4 rounded-full text-white text-lg font-semibold shadow-xl"
+        >
+          Zjistit více
+        </a>
+
+      </div>
+
+    </section>
+
+    <!-- O NAS -->
+    <section
+      id="onas"
+      class="min-h-screen flex items-center bg-gradient-to-b from-green-100 to-teal-50"
+    >
+
+      <div class="max-w-5xl mx-auto px-6 py-24">
+
+        <p class="uppercase tracking-[0.2em] text-blue-600 font-semibold mb-4">
+          O AREÁLU
+        </p>
+
+        <h2 class="text-4xl md:text-5xl font-black mb-10">
+          Relax v přírodě bez chemie
+        </h2>
+
+        <p class="text-lg md:text-xl leading-9 text-gray-600">
+          TOP BIOTOP JINCE je moderní přírodní koupaliště,
+          kde se spojuje čistá voda, klidná atmosféra
+          a odpočinek v srdci přírody.
+
+          Díky biologickému čištění bez použití chlóru
+          si u nás užijete koupání šetrné k pokožce
+          i příjemné prostředí pro rodiny, děti
+          i letní relax s přáteli.
+
+          Součástí areálu je také občerstvení,
+          sportovní vyžití, dětské atrakce
+          a možnost kempování v pohodové atmosféře.
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- AKTIVITY -->
+      <section
+        id="aktivity"
+        class="min-h-screen flex items-center bg-gradient-to-b from-teal-50 to-sky-100"
+      >
+
+        <div class="max-w-7xl mx-auto px-6 py-24">
+
+        <p class="uppercase tracking-[0.2em] text-blue-600 font-semibold mb-4">
+          AKTIVITY
+        </p>
+
+        <h2 class="text-4xl md:text-5xl font-black mb-16">
+          Co u nás najdete
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
+
+          <!-- PRIRODNI KOUPANI -->
+          <div class="bg-white/80 backdrop-blur-md rounded-3xl p-10 shadow-xl border border-white/40 hover:-translate-y-2 transition duration-300">
+
+            <div class="text-5xl mb-6">
+              🌿
+            </div>
+
+            <h3 class="text-2xl font-bold mb-4">
+              Přírodní koupání
+            </h3>
+
+            <p class="text-gray-600 leading-7">
+              Biologicky čištěná voda bez chlóru
+              vhodná i pro citlivou pokožku.
+              Čisté koupání v přírodním stylu.
+            </p>
+
+          </div>
+
+          <!-- SPORT -->
+          <div class="bg-white/80 backdrop-blur-md rounded-3xl p-10 shadow-xl border border-white/40 hover:-translate-y-2 transition duration-300">
+
+            <div class="text-5xl mb-6">
+              🏐
+            </div>
+
+            <h3 class="text-2xl font-bold mb-4">
+              Sport a zábava
+            </h3>
+
+            <p class="text-gray-600 leading-7">
+              Beach volejbal, stolní tenis,
+              lodičky a další letní aktivity
+              pro děti i dospělé.
+            </p>
+
+          </div>
+
+          <!-- KEMPOVANI -->
+          <div class="bg-white/80 backdrop-blur-md rounded-3xl p-10 shadow-xl border border-white/40 hover:-translate-y-2 transition duration-300">
+
+            <div class="text-5xl mb-6">
+              ⛺
+            </div>
+
+            <h3 class="text-2xl font-bold mb-4">
+              Kempování
+            </h3>
+
+            <p class="text-gray-600 leading-7">
+              Klidné prostředí pro stanování
+              a odpočinek v přírodě.
+              Ideální pro letní víkendy.
+            </p>
+
+          </div>
+
+          <!-- ZAZEMI -->
+          <div class="bg-white/80 backdrop-blur-md rounded-3xl p-10 shadow-xl border border-white/40 hover:-translate-y-2 transition duration-300">
+
+            <div class="text-5xl mb-6">
+              🚿
+            </div>
+
+            <h3 class="text-2xl font-bold mb-4">
+              Moderní zázemí
+            </h3>
+
+            <p class="text-gray-600 leading-7">
+              Nové sociální zázemí,
+              prostorné převlékárny,
+              sprchy a komfortní vybavení
+              pro rodiny s dětmi.
+            </p>
+
+          </div>
+
+          <!-- DETSKE ATRAKCE -->
+          <div class="bg-white/80 backdrop-blur-md rounded-3xl p-10 shadow-xl border border-white/40 hover:-translate-y-2 transition duration-300">
+
+            <div class="text-5xl mb-6">
+              🎈
+            </div>
+
+            <h3 class="text-2xl font-bold mb-4">
+              Dětské atrakce
+            </h3>
+
+            <p class="text-gray-600 leading-7">
+              Brouzdaliště, hřiště,
+              kolotoč a zábava pro nejmenší.
+              Pravidelně pořádáme dětské akce.
+            </p>
+
+          </div>
+
+          <!-- OBCERSTVENI -->
+          <div class="bg-white/80 backdrop-blur-md rounded-3xl p-10 shadow-xl border border-white/40 hover:-translate-y-2 transition duration-300">
+
+            <div class="text-5xl mb-6">
+              🍔
+            </div>
+
+            <h3 class="text-2xl font-bold mb-4">
+              Občerstvení & grill
+            </h3>
+
+            <p class="text-gray-600 leading-7">
+              Točené pivo, letní drinky,
+              grilované speciality,
+              zmrzlina i teplá kuchyně
+              během celého dne.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- OTVIRACI DOBA -->
+    <section
+      id="oteviraci-doba"
+      class="min-h-screen flex items-center bg-gradient-to-b from-sky-100 to-white"
+    >
+
+      <div class="max-w-5xl mx-auto px-6 py-24 text-center">
+
+        <p class="uppercase tracking-[0.2em] text-blue-600 font-semibold mb-4">
+          OTEVÍRACÍ DOBA
+        </p>
+
+        <h2 class="text-4xl md:text-5xl font-black mb-16">
+          Kdy máme otevřeno
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+          <div class="bg-white rounded-3xl p-10 shadow-xl">
+
+            <p class="text-sm uppercase tracking-widest text-blue-500 mb-4">
+              Pondělí – Čtvrtek
+            </p>
+
+            <h3 class="text-5xl font-black text-gray-800 mb-4">
+              9:30 – 20:00
+            </h3>
+
+            <p class="text-gray-500">
+              Klidnější provoz během pracovního týdne.
+            </p>
+
+          </div>
+
+          <div class="bg-white rounded-3xl p-10 shadow-xl">
+
+            <p class="text-sm uppercase tracking-widest text-blue-500 mb-4">
+              Pátek – Neděle
+            </p>
+
+            <h3 class="text-5xl font-black text-gray-800 mb-4">
+              9:00 – 21:00
+            </h3>
+
+            <p class="text-gray-500">
+              Prodloužená otevírací doba během víkendů.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- CENIK -->
+    <section
+      id="cennik"
+      class="min-h-screen flex items-center bg-gradient-to-b from-white to-sky-50"
+    >
+
+      <div class="max-w-7xl mx-auto px-6 py-24 w-full">
+
+        <p class="uppercase tracking-[0.2em] text-blue-600 font-semibold mb-4">
+          CENÍK
+        </p>
+
+        <h2 class="text-4xl md:text-5xl font-black mb-16">
+          Vstupné a služby
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+
+          <!-- VSTUPNE -->
+          <div class="bg-white rounded-3xl p-10 shadow-xl">
+
+            <h3 class="text-3xl font-black mb-8">
+              Vstupné koupaliště
+            </h3>
+
+            <div class="space-y-5 text-lg">
+
+              <div class="flex justify-between border-b border-gray-200 pb-3">
+                <span>Dospělý (od 15 let)</span>
+                <span class="font-semibold">90 Kč</span>
+              </div>
+
+              <div class="flex justify-between border-b border-gray-200 pb-3">
+                <span>Děti do 3 let</span>
+                <span class="font-semibold text-green-600">ZDARMA</span>
+              </div>
+
+              <div class="flex justify-between border-b border-gray-200 pb-3">
+                <span>Děti (3–15 let)</span>
+                <span class="font-semibold">60 Kč</span>
+              </div>
+
+              <div class="flex justify-between border-b border-gray-200 pb-3">
+                <span>Senioři (60+ let)</span>
+                <span class="font-semibold">60 Kč</span>
+              </div>
+
+              <div class="flex justify-between border-b border-gray-200 pb-3">
+                <span>Rodinné vstupné</span>
+                <span class="font-semibold">250 Kč</span>
+              </div>
+
+            </div>
+
+            <p class="mt-8 text-gray-500">
+              Po 17:00 vstupné za polovinu.
+            </p>
+
+          </div>
+
+            <!-- UBYTOVÁNÍ -->
+            <div class="bg-white rounded-3xl p-10 shadow-xl">
+
+              <h3 class="text-3xl font-black mb-8">
+                Ceník ubytování
+              </h3>
+
+              <!-- KEMP -->
+              <div class="mb-10">
+
+                <h4 class="text-2xl font-bold mb-5 text-gray-800">
+                  Kemp
+                </h4>
+
+                <div class="space-y-5 text-lg">
+
+                  <div class="flex justify-between border-b border-gray-200 pb-3">
+                    <span>Stan</span>
+                    <span class="font-semibold">100 Kč / noc</span>
+                  </div>
+
+                  <div class="flex justify-between border-b border-gray-200 pb-3">
+                    <span>Karavan</span>
+                    <span class="font-semibold">280 Kč / noc</span>
+                  </div>
+
+                  <div class="flex justify-between border-b border-gray-200 pb-3">
+                    <span>Dospělý</span>
+                    <span class="font-semibold">120 Kč / noc</span>
+                  </div>
+
+                  <div class="flex justify-between border-b border-gray-200 pb-3">
+                    <span>Děti do 3 let</span>
+                    <span class="font-semibold text-green-600">ZDARMA</span>
+                  </div>
+
+                  <div class="flex justify-between border-b border-gray-200 pb-3">
+                    <span>Děti (3–15 let)</span>
+                    <span class="font-semibold">60 Kč / noc</span>
+                  </div>
+
+                  <div class="flex justify-between border-b border-gray-200 pb-3">
+                    <span>Senioři (60+ let)</span>
+                    <span class="font-semibold">60 Kč / noc</span>
+                  </div>
+
+                  <div class="flex justify-between border-b border-gray-200 pb-3">
+                    <span>Elektrická přípojka</span>
+                    <span class="font-semibold">150 Kč / den</span>
+                  </div>
+
+                </div>
+
+              </div>
+
+              <!-- CHATKA -->
+              <div>
+
+                <h4 class="text-2xl font-bold mb-5 text-gray-800">
+                  Chatka Oskarka
+                </h4>
+
+                <div class="space-y-5 text-lg">
+
+                  <div class="flex justify-between border-b border-gray-200 pb-3">
+                    <span>4 osoby</span>
+                    <span class="font-semibold">1200 Kč / noc</span>
+                  </div>
+
+                  <div class="flex justify-between border-b border-gray-200 pb-3">
+                    <span>2 osoby</span>
+                    <span class="font-semibold">1000 Kč / noc</span>
+                  </div>
+
+                </div>
+              
+                <p class="mt-8 text-gray-500">
+                  Pro ubytované vstup na koupaliště zdarma.
+                </p>
+
+              </div>
+
+            </div>
+
+          <!-- PUJCOVNA -->
+          <div class="bg-white rounded-3xl p-10 shadow-xl">
+
+            <h3 class="text-3xl font-black mb-8">
+              Půjčovna
+            </h3>
+
+            <div class="space-y-5 text-lg">
+
+              <div class="flex justify-between border-b border-gray-200 pb-3">
+                <span>Dětské lodičky malé</span>
+                <span class="font-semibold">30 Kč / 30 min</span>
+              </div>
+
+              <div class="flex justify-between border-b border-gray-200 pb-3">
+                <span>Dětské lodičky velké</span>
+                <span class="font-semibold">40 Kč / 30 min</span>
+              </div>
+
+              <div class="flex justify-between border-b border-gray-200 pb-3">
+                <span>Plážové lehátko</span>
+                <span class="font-semibold">60 Kč / den</span>
+              </div>
+
+              <div class="flex justify-between border-b border-gray-200 pb-3">
+                <span>Zapůjčení skříňky</span>
+                <span class="font-semibold">50 Kč / den</span>
+              </div>
+
+            </div>
+
+          </div>
+
+          <!-- SPORT -->
+          <div class="bg-white rounded-3xl p-10 shadow-xl flex flex-col justify-between">
+
+            <div>
+
+              <h3 class="text-3xl font-black mb-8">
+                Sport
+              </h3>
+
+              <div class="space-y-5 text-lg">
+                <div class="flex justify-between border-b border-gray-200 pb-3 text-lg">
+
+                  <span>Beach volejbal</span>
+
+                  <span class="font-semibold">
+                    100 Kč / hod
+                  </span>
+
+                </div>
+
+                <div class="flex justify-between border-b border-gray-200 pb-3 text-lg">
+
+                  <span>Ping pong</span>
+
+                  <span class="font-semibold">
+                    xxx Kč / hod
+                  </span>
+
+                </div>
+              </div>
+            </div>
+
+            <p class="mt-8 text-gray-500">
+              Míče dle domluvy s obsluhou.
+            </p>
+
+          </div>
+
+          
+
+        </div>
+
+      </div>
+
+    </section>
+    
+
+    <section id="galerie" class="bg-slate-900 py-24">
+      <div class="max-w-7xl mx-auto px-6">
+
+        <p class="uppercase tracking-[0.2em] text-sky-400 font-semibold mb-4">
+          GALÉRIA
+        </p>
+
+        <h2 class="text-4xl md:text-5xl font-black mb-10 text-white">
+          Atmosféra areálu
+        </h2>
+
+        <!-- GALÉRIA -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+          <img src="images/bio-1.png" class="gallery-img h-80 w-full object-cover rounded-3xl cursor-pointer transition duration-300 hover:scale-105">
+          <img src="images/bio-2.png" class="gallery-img h-80 w-full object-cover rounded-3xl cursor-pointer transition duration-300 hover:scale-105">
+          <img src="images/bio-3.png" class="gallery-img h-80 w-full object-cover rounded-3xl cursor-pointer transition duration-300 hover:scale-105">
+          <img src="images/bio-4.png" class="gallery-img h-80 w-full object-cover rounded-3xl cursor-pointer transition duration-300 hover:scale-105">
+          <img src="images/bio-5.png" class="gallery-img h-80 w-full object-cover rounded-3xl cursor-pointer transition duration-300 hover:scale-105">
+          <img src="images/bio-6.png" class="gallery-img h-80 w-full object-cover rounded-3xl cursor-pointer transition duration-300 hover:scale-105">
+          <img src="images/bio-7.png" class="gallery-img h-80 w-full object-cover rounded-3xl cursor-pointer transition duration-300 hover:scale-105">
+          <img src="images/bio-8.png" class="gallery-img h-80 w-full object-cover rounded-3xl cursor-pointer transition duration-300 hover:scale-105">
+          <img src="images/bio-9.png" class="gallery-img h-80 w-full object-cover rounded-3xl cursor-pointer transition duration-300 hover:scale-105">
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- LIGHTBOX -->
+    <div id="lightbox"
+         class="fixed inset-0 bg-black/90 hidden items-center justify-center z-50 cursor-pointer">
+
+      <img id="lightboxImg"
+           class="max-w-[90vw] max-h-[90vh] rounded-2xl">
+
+    </div>
+
+    <script>
+      const images = document.querySelectorAll<HTMLImageElement>('.gallery-img');
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightboxImg') as HTMLImageElement;
+
+      if (!lightbox || !lightboxImg) {
+        throw new Error('Lightbox elementy neboli nájdené.');
+      }
+
+      images.forEach(img => {
+        img.addEventListener('click', () => {
+          lightboxImg.src = img.src;
+          lightbox.classList.remove('hidden');
+          lightbox.classList.add('flex');
+        });
+      });
+
+      lightbox.addEventListener('click', () => {
+        lightbox.classList.add('hidden');
+        lightbox.classList.remove('flex');
+      });
+    </script>
+
+
+    <!-- KONTAKT -->
+    <section
+      id="kontakt"
+      class="min-h-screen flex items-center bg-gradient-to-b from-slate-50 to-sky-50"
+    >
+
+      <div class="max-w-7xl mx-auto px-6 py-24 w-full">
+
+        <p class="uppercase tracking-[0.2em] text-blue-600 font-semibold mb-4">
+          KONTAKT
+        </p>
+
+        <h2 class="text-4xl md:text-5xl font-black mb-16">
+          Navštivte nás
+        </h2>
+
+
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-stretch">
+          <!-- INFO -->
+          <div class="bg-white rounded-3xl p-10 shadow-xl flex flex-col justify-center">
+
+            <div class="space-y-5 text-lg text-gray-700">
+
+              <div>
+                <p class="font-semibold text-gray-900">📍 Prevádzka</p>
+                <p>Bio Koupaliště Jince</p>
+              </div>
+
+              <div>
+                <p class="font-semibold text-gray-900">📞 Telefón</p>
+                <p>
+                  <a href="tel:+420773923931" class="hover:text-blue-600">
+                    +420 773 923 931
+                  </a>
+                </p>
+              </div>
+
+              <div>
+                <p class="font-semibold text-gray-900">✉️ E-mail</p>
+                <p>
+                  <a href="mailto:info@topbiotop.cz" class="hover:text-blue-600">
+                    xxx??info@topbiotop.cz
+                  </a>
+                </p>
+              </div>
+
+              <div>
+                <p class="font-semibold text-gray-900">🌐 Sociálne siete</p>
+
+                <a
+                  href="https://www.facebook.com/BioTopJince"
+                  target="_blank"
+                  class="inline-flex items-center gap-2 text-blue-600 hover:text-blue-700 font-medium"
+                >
+                  Facebook Bio Koupaliště Jince
+                </a>
+              </div>
+
+              <div class="border-t pt-5">
+                <p class="font-semibold text-gray-900 mb-2">
+                  Fakturačné údaje
+                </p>
+
+                <p>IČO: 08111545</p>
+
+                <p class="mt-2">
+                  Zvoľská 696/3<br>
+                  Praha 4 – Lhotka<br>
+                  142 00
+                </p>
+              </div>
+
+            </div>
+            <a
+              href="https://www.google.com/maps/place/Bio+Koupali%C5%A1t%C4%9B/@49.7891522,13.966706,2295m/data=!3m1!1e3!4m6!3m5!1s0x470b0887c2a07e81:0x937891a92a59446c!8m2!3d49.790553!4d13.9711715!16s%2Fg%2F11cmgxk7b0"
+              target="_blank"
+              class="inline-flex items-center justify-center bg-blue-600 hover:bg-blue-700 transition px-6 py-4 rounded-2xl text-white font-semibold shadow-lg mt-6 w-fit"
+            >
+              Otevřít v Google Maps
+            </a>
+        </div>
+
+          <!-- MAPA -->
+          <div class="rounded-3xl overflow-hidden shadow-2xl min-h-[500px]">
+
+            <iframe
+              src="https://www.google.com/maps?q=49.790553,13.9711715&z=16&output=embed"
+              width="100%"
+              height="100%"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            >
+            </iframe>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black text-white py-10">
+
+      <div class="max-w-7xl mx-auto px-6 text-center">
+
+        <p class="text-white/70">
+          © 2026 TOP BIOTOP JINCE
+        </p>
+
+      </div>
+
+    </footer>
+
+  </body>
+
+</html>
